@@ -12,7 +12,11 @@ function show() {
 }
 
 function move(step) {
-  now = Math.min(Math.max(now + step, 1), total);
+  if (now + step > total) {
+    reader.close();
+    return;
+  }
+  now = Math.max(now + step, 1);
   show();
 }
 
@@ -29,6 +33,14 @@ for (const manga of document.querySelectorAll(".manga")) {
 reader.querySelector(".next").addEventListener("click", () => move(1));
 reader.querySelector(".prev").addEventListener("click", () => move(-1));
 reader.querySelector(".close").addEventListener("click", () => reader.close());
+reader.addEventListener("click", (event) => {
+  if (event.target !== reader) return;
+  const box = reader.getBoundingClientRect();
+  const outside =
+    event.clientX < box.left || event.clientX > box.right ||
+    event.clientY < box.top || event.clientY > box.bottom;
+  if (outside) reader.close();
+});
 document.addEventListener("keydown", (event) => {
   if (!reader.open) return;
   if (event.key === "ArrowLeft") move(1);

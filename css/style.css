@@ -115,3 +115,18 @@ gap: 0px;}
     margin-left: -120px;
   }
 }
+
+@media (max-width: 600px){
+  .header-image{height: 120px;}
+  nav{flex-wrap: wrap;}
+  nav a{padding: 10px 14px;}
+  main{padding: 12px; overflow-wrap: anywhere;}
+
+  .top-layout{align-items: stretch;}
+  .top-layout > section{flex: none;}
+  .top-about{width: auto; text-align: center;}
+  .top-about img{max-width: 160px;}
+
+  .player-row audio{width: 100%; max-width: 350px;}
+  .reader img{max-width: 92vw; max-height: 75vh;}
+}
