@@ -85,6 +85,33 @@ display: block;}
 .about2{ color: #4C2F2F;
 gap: 0px;}
 
-.counter {
-  text-align: center;
+.top-layout{display: flex; gap: 24px; align-items: flex-start;}
+.top-about{width: 220px;}
+.top-about img{max-width: 100%;}
+.top-layout > section{ flex: 1;}
+@media (max-width: 600px){
+  .top-layout{flex-direction: column;}
+}
+
+.top-about {
+  box-sizing: border-box;
+  width: clamp(140px, 22vw, 220px);
+  flex-shrink: 0;
+  border: 1px solid #d6c49a;
+  border-radius: 8px;
+  padding: 12px;
+  background-color: #fffaf0;
+  color: #4C2F2F;
+}
+
+@media (max-width: 1000px) {
+  .top-about {
+    font-size: 0.85rem;
+  }
+}
+
+@media (min-width: 1240px) {
+  .top-about {
+    margin-left: -120px;
+  }
 }
