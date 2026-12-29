@@ -1,7 +1,7 @@
 console.log("読み込みOK");
 
 const articles =[{date: "2026-12-24", title: "ホームページを作成", text: "ホームページを作成しました。裏話など、少し深層の話はこちらで", category: "報告", url: "articles/20261224.html"},
-    {date: "2026-12-24", title: "オマージュについて", text: "知りたい方はチェック", category: "開発秘話", url: "articles/20261224-2.html"},
+    {date: "2026-12-24", title: "Windows版のが一つ売れたらしい", text: "らしい", category: "開発秘話", url: "articles/20261224-2.html"},
 ];
 
 
