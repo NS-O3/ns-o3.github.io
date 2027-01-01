@@ -1,7 +1,7 @@
 name: ノート新着の取得
 on:
   schedule:
-    - cron: "17 3 */2 * *"
+    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:
