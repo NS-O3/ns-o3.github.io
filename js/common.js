@@ -7,7 +7,7 @@ nav.innerHTML =`
     <a href="/music.html">音楽室</a>
     <a href="/illust.html">イラスト</a>
     <a href="/manga.html">マンガ</a>
-    <a href="/blog.html">記事</a>
+    <a href="/blog.html">サイト内記事</a>
     <a href="/about.html">ABOUT</a>
   `;
 
