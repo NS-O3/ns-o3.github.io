@@ -1,9 +1,7 @@
-import { writeFile } from "node:fs/promises";
-
 [
-{"date": "2026-12-30", 
-"title":"君、",
-"url": "https://note.com/nso3_/n/n62c361a0e8a4"}
+  {
+    "date": "2026-12-30",
+    "title": "君、",
+    "url": "https://note.com/nso3_/n/n62c361a0e8a4"
+  }
 ]
-
-await writeFile("data/note.json", JSON.stringify(notes, null, 2));
